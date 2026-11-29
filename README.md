@@ -2,7 +2,7 @@
 
 Ce dépôt réunit le code Python des shots de la newsletter [MonShotData](https://www.monshotdata.com) : des astuces concrètes en data science, machine learning et IA, que tu peux appliquer tout de suite.
 
-Les notebooks Jupyter qui accompagnent les shots sont ici, rangés par thème : **186 notebooks** répartis en 16 dossiers de sujets, plus un dossier de jeux de données.
+Les notebooks Jupyter qui accompagnent les shots sont ici, rangés par thème : **188 notebooks** répartis en 16 dossiers de sujets, plus un dossier de jeux de données.
 
 ## Comment retrouver le code d'un shot
 
@@ -29,13 +29,13 @@ jupyter notebook
 | [`Astuces Jupyter`](https://github.com/moncoachdata/MonShotData/tree/main/Astuces%20Jupyter) | Gagner du temps dans Jupyter : commandes magiques, sorties de cellules, interactivité. | 6 |
 | [`Debugging`](https://github.com/moncoachdata/MonShotData/tree/main/Debugging) | Déboguer autrement qu'avec `print()` : IceCream, PySnooper. | 3 |
 | [`Données Manquantes`](https://github.com/moncoachdata/MonShotData/tree/main/Donne%CC%81es%20Manquantes) | Visualiser et gérer les valeurs manquantes. | 2 |
-| [`Machine Learning`](https://github.com/moncoachdata/MonShotData/tree/main/Machine%20Learning) | Clustering, régression, PCA, réseaux de neurones, entraînement PyTorch, évaluation et préparation des données. | 34 |
+| [`Machine Learning`](https://github.com/moncoachdata/MonShotData/tree/main/Machine%20Learning) | Clustering, régression, PCA, réseaux de neurones, entraînement PyTorch, évaluation et préparation des données. | 35 |
 | [`NumPy`](https://github.com/moncoachdata/MonShotData/tree/main/NumPy) | Calcul matriciel, performances et petites astuces NumPy. | 8 |
 | [`Optimisation Mémoire`](https://github.com/moncoachdata/MonShotData/tree/main/Optimisation%20Me%CC%81moire) | Consommer moins de mémoire : générateurs, types de données. | 4 |
 | [`Optimisation du temps d'exécution`](https://github.com/moncoachdata/MonShotData/tree/main/Optimisation%20du%20temps%20d%27exe%CC%81cution) | Aller plus vite : Pandas, NumPy, Numba, Codon, Spark, formats de fichiers. | 15 |
 | [`Outils cools`](https://github.com/moncoachdata/MonShotData/tree/main/Outils%20cools) | Des outils pratiques pour analyser ses données. | 1 |
 | [`Pandas`](https://github.com/moncoachdata/MonShotData/tree/main/Pandas) | Manipuler les DataFrames plus vite et plus proprement. | 29 |
-| [`Plotting`](https://github.com/moncoachdata/MonShotData/tree/main/Plotting) | Visualisation de données : Matplotlib, Seaborn, Plotly et graphiques alternatifs. | 32 |
+| [`Plotting`](https://github.com/moncoachdata/MonShotData/tree/main/Plotting) | Visualisation de données : Matplotlib, Seaborn, Plotly et graphiques alternatifs. | 33 |
 | [`Python`](https://github.com/moncoachdata/MonShotData/tree/main/Python) | Python au-delà des bases : classes, dataclasses, mutabilité, décorateurs… | 36 |
 | [`Sklearn`](https://github.com/moncoachdata/MonShotData/tree/main/Sklearn) | Scikit-learn : modèles de base, KMeans avec Faiss, Skorch, arbres de décision. | 6 |
 | [`SQL`](https://github.com/moncoachdata/MonShotData/tree/main/SQL) | Requêtes SQL avec DuckDB : joins, piège de NOT IN, GROUPING SETS. | 3 |
@@ -95,7 +95,7 @@ _Visualiser et gérer les valeurs manquantes._
 </details>
 
 <details>
-<summary><b>Machine Learning</b> · 34 notebooks</summary>
+<summary><b>Machine Learning</b> · 35 notebooks</summary>
 
 _Clustering, régression, PCA, réseaux de neurones, entraînement PyTorch, évaluation et préparation des données._
 
@@ -124,6 +124,7 @@ _Clustering, régression, PCA, réseaux de neurones, entraînement PyTorch, éva
 | [Un batch size de 128... sur un petit GPU ?](https://www.monshotdata.com/p/accumulation-gradients) | [Accumulation de gradients](https://github.com/moncoachdata/MonShotData/blob/main/Machine%20Learning/Accumulation-Gradients.ipynb) | [Colab](https://colab.research.google.com/github/moncoachdata/MonShotData/blob/main/Machine%20Learning/Accumulation-Gradients.ipynb) |
 | [Label smoothing : la technique simple pour mieux généraliser](https://www.monshotdata.com/p/label-smoothing-regularisation) | [Label Smoothing](https://github.com/moncoachdata/MonShotData/blob/main/Machine%20Learning/Label-Smoothing.ipynb) | [Colab](https://colab.research.google.com/github/moncoachdata/MonShotData/blob/main/Machine%20Learning/Label-Smoothing.ipynb) |
 | [Pourquoi le Dropout régularise si mal tes CNN](https://www.monshotdata.com/p/dropblock-regularisation-cnn-pytorch) | [DropBlock](https://github.com/moncoachdata/MonShotData/blob/main/Machine%20Learning/DropBlock.ipynb) | [Colab](https://colab.research.google.com/github/moncoachdata/MonShotData/blob/main/Machine%20Learning/DropBlock.ipynb) |
+| [KMeans en mini-batch : comment ça marche vraiment ?](https://www.monshotdata.com/p/kmeans-mini-batch-fonctionnement) | [KMeans Mini Batch](https://github.com/moncoachdata/MonShotData/blob/main/Machine%20Learning/KMeans-Mini-Batch.ipynb) | [Colab](https://colab.research.google.com/github/moncoachdata/MonShotData/blob/main/Machine%20Learning/KMeans-Mini-Batch.ipynb) |
 
 **Autres notebooks du dossier**
 
@@ -265,7 +266,7 @@ _Manipuler les DataFrames plus vite et plus proprement._
 </details>
 
 <details>
-<summary><b>Plotting</b> · 32 notebooks</summary>
+<summary><b>Plotting</b> · 33 notebooks</summary>
 
 _Visualisation de données : Matplotlib, Seaborn, Plotly et graphiques alternatifs._
 
@@ -296,6 +297,7 @@ _Visualisation de données : Matplotlib, Seaborn, Plotly et graphiques alternati
 | [Visualiser l'évolution d'un classement ? Oublie les barres.](https://www.monshotdata.com/p/bump-chart-visualisation-classement-python) | [Bump chart](https://github.com/moncoachdata/MonShotData/blob/main/Plotting/Bump-chart.ipynb) | [Colab](https://colab.research.google.com/github/moncoachdata/MonShotData/blob/main/Plotting/Bump-chart.ipynb) |
 | [Rends tes graphiques Matplotlib ultra-nets avec une seule ligne de code](https://www.monshotdata.com/p/matplotlib-graphiques-nets-svg-jupyter) | [Matplotlib graphiques nets SVG](https://github.com/moncoachdata/MonShotData/blob/main/Plotting/Matplotlib-Graphiques-Nets-SVG.ipynb) | [Colab](https://colab.research.google.com/github/moncoachdata/MonShotData/blob/main/Plotting/Matplotlib-Graphiques-Nets-SVG.ipynb) |
 | [Matplotlib n’est pas limité. Tu l'utilises mal.](https://www.monshotdata.com/p/matplotlib-graphiques-pro) | [Matplotlib graphiques pro](https://github.com/moncoachdata/MonShotData/blob/main/Plotting/Matplotlib-Graphiques-Pro.ipynb) | [Colab](https://colab.research.google.com/github/moncoachdata/MonShotData/blob/main/Plotting/Matplotlib-Graphiques-Pro.ipynb) |
+| [Ridgeline plot : compare 12 distributions sans fouillis](https://www.monshotdata.com/p/ridgeline-plot-python-comparer-distributions) | [Ridgeline Plot Seaborn](https://github.com/moncoachdata/MonShotData/blob/main/Plotting/Ridgeline-Plot-Seaborn.ipynb) | [Colab](https://colab.research.google.com/github/moncoachdata/MonShotData/blob/main/Plotting/Ridgeline-Plot-Seaborn.ipynb) |
 
 **Autres notebooks du dossier**
 
