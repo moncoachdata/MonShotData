@@ -2,7 +2,7 @@
 
 Ce dépôt réunit le code Python des shots de la newsletter [MonShotData](https://www.monshotdata.com) : des astuces concrètes en data science, machine learning et IA, que tu peux appliquer tout de suite.
 
-Les notebooks Jupyter qui accompagnent les shots sont ici, rangés par thème : **190 notebooks** répartis en 16 dossiers de sujets, plus un dossier de jeux de données.
+Les notebooks Jupyter qui accompagnent les shots sont ici, rangés par thème : **191 notebooks** répartis en 16 dossiers de sujets, plus un dossier de jeux de données.
 
 ## Comment retrouver le code d'un shot
 
@@ -29,7 +29,7 @@ jupyter notebook
 | [`Astuces Jupyter`](https://github.com/moncoachdata/MonShotData/tree/main/Astuces%20Jupyter) | Gagner du temps dans Jupyter : commandes magiques, sorties de cellules, interactivité. | 6 |
 | [`Debugging`](https://github.com/moncoachdata/MonShotData/tree/main/Debugging) | Déboguer autrement qu'avec `print()` : IceCream, PySnooper. | 3 |
 | [`Données Manquantes`](https://github.com/moncoachdata/MonShotData/tree/main/Donne%CC%81es%20Manquantes) | Visualiser et gérer les valeurs manquantes. | 2 |
-| [`Machine Learning`](https://github.com/moncoachdata/MonShotData/tree/main/Machine%20Learning) | Clustering, régression, PCA, réseaux de neurones, entraînement PyTorch, fine-tuning LoRA, évaluation et préparation des données. | 37 |
+| [`Machine Learning`](https://github.com/moncoachdata/MonShotData/tree/main/Machine%20Learning) | Clustering, régression, PCA, réseaux de neurones, entraînement PyTorch, fine-tuning LoRA, évaluation et préparation des données. | 38 |
 | [`NumPy`](https://github.com/moncoachdata/MonShotData/tree/main/NumPy) | Calcul matriciel, performances et petites astuces NumPy. | 8 |
 | [`Optimisation Mémoire`](https://github.com/moncoachdata/MonShotData/tree/main/Optimisation%20Me%CC%81moire) | Consommer moins de mémoire : générateurs, types de données. | 4 |
 | [`Optimisation du temps d'exécution`](https://github.com/moncoachdata/MonShotData/tree/main/Optimisation%20du%20temps%20d%27exe%CC%81cution) | Aller plus vite : Pandas, NumPy, Numba, Codon, Spark, formats de fichiers. | 15 |
@@ -95,7 +95,7 @@ _Visualiser et gérer les valeurs manquantes._
 </details>
 
 <details>
-<summary><b>Machine Learning</b> · 37 notebooks</summary>
+<summary><b>Machine Learning</b> · 38 notebooks</summary>
 
 _Clustering, régression, PCA, réseaux de neurones, entraînement PyTorch, fine-tuning LoRA, évaluation et préparation des données._
 
@@ -127,6 +127,7 @@ _Clustering, régression, PCA, réseaux de neurones, entraînement PyTorch, fine
 | [KMeans en mini-batch : comment ça marche vraiment ?](https://www.monshotdata.com/p/kmeans-mini-batch-fonctionnement) | [KMeans Mini Batch](https://github.com/moncoachdata/MonShotData/blob/main/Machine%20Learning/KMeans-Mini-Batch.ipynb) | [Colab](https://colab.research.google.com/github/moncoachdata/MonShotData/blob/main/Machine%20Learning/KMeans-Mini-Batch.ipynb) |
 | [Élaguer un arbre de décision de façon interactive](https://www.monshotdata.com/p/elaguer-arbre-decision-diagramme-sankey-interactif) | [Élagage arbre de décision Sankey](https://github.com/moncoachdata/MonShotData/blob/main/Machine%20Learning/Elagage-Arbre-Decision-Sankey.ipynb) | [Colab](https://colab.research.google.com/github/moncoachdata/MonShotData/blob/main/Machine%20Learning/Elagage-Arbre-Decision-Sankey.ipynb) |
 | [LoRA from scratch : fine-tuner un LLM en PyTorch](https://www.monshotdata.com/p/lora-from-scratch-pytorch-fine-tuning-llm) | [LoRA from scratch](https://github.com/moncoachdata/MonShotData/blob/main/Machine%20Learning/LoRA-from-scratch.ipynb) | [Colab](https://colab.research.google.com/github/moncoachdata/MonShotData/blob/main/Machine%20Learning/LoRA-from-scratch.ipynb) |
+| [Condenser un Random Forest en un seul arbre de décision](https://www.monshotdata.com/p/condenser-random-forest-arbre-decision) | [Random Forest vers arbre de décision](https://github.com/moncoachdata/MonShotData/blob/main/Machine%20Learning/Random-Forest-Vers-Arbre-Decision.ipynb) | [Colab](https://colab.research.google.com/github/moncoachdata/MonShotData/blob/main/Machine%20Learning/Random-Forest-Vers-Arbre-Decision.ipynb) |
 
 **Autres notebooks du dossier**
 
