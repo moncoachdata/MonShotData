@@ -2,7 +2,7 @@
 
 Ce dépôt réunit le code Python des shots de la newsletter [MonShotData](https://www.monshotdata.com) : des astuces concrètes en data science, machine learning et IA, que tu peux appliquer tout de suite.
 
-Les notebooks Jupyter qui accompagnent les shots sont ici, rangés par thème : **193 notebooks** répartis en 16 dossiers de sujets, plus un dossier de jeux de données.
+Les notebooks Jupyter qui accompagnent les shots sont ici, rangés par thème : **194 notebooks** répartis en 16 dossiers de sujets, plus un dossier de jeux de données.
 
 ## Comment retrouver le code d'un shot
 
@@ -29,7 +29,7 @@ jupyter notebook
 | [`Astuces Jupyter`](https://github.com/moncoachdata/MonShotData/tree/main/Astuces%20Jupyter) | Gagner du temps dans Jupyter : commandes magiques, sorties de cellules, interactivité. | 6 |
 | [`Debugging`](https://github.com/moncoachdata/MonShotData/tree/main/Debugging) | Déboguer autrement qu'avec `print()` : IceCream, PySnooper. | 3 |
 | [`Données Manquantes`](https://github.com/moncoachdata/MonShotData/tree/main/Donne%CC%81es%20Manquantes) | Visualiser et gérer les valeurs manquantes. | 2 |
-| [`Machine Learning`](https://github.com/moncoachdata/MonShotData/tree/main/Machine%20Learning) | Clustering, régression, PCA, réseaux de neurones, entraînement PyTorch, fine-tuning LoRA, RAG, évaluation et préparation des données. | 40 |
+| [`Machine Learning`](https://github.com/moncoachdata/MonShotData/tree/main/Machine%20Learning) | Clustering, régression, PCA, réseaux de neurones, entraînement PyTorch, fine-tuning LoRA, RAG, évaluation et préparation des données. | 41 |
 | [`NumPy`](https://github.com/moncoachdata/MonShotData/tree/main/NumPy) | Calcul matriciel, performances et petites astuces NumPy. | 8 |
 | [`Optimisation Mémoire`](https://github.com/moncoachdata/MonShotData/tree/main/Optimisation%20Me%CC%81moire) | Consommer moins de mémoire : générateurs, types de données. | 4 |
 | [`Optimisation du temps d'exécution`](https://github.com/moncoachdata/MonShotData/tree/main/Optimisation%20du%20temps%20d%27exe%CC%81cution) | Aller plus vite : Pandas, NumPy, Numba, Codon, Spark, formats de fichiers. | 15 |
@@ -95,7 +95,7 @@ _Visualiser et gérer les valeurs manquantes._
 </details>
 
 <details>
-<summary><b>Machine Learning</b> · 40 notebooks</summary>
+<summary><b>Machine Learning</b> · 41 notebooks</summary>
 
 _Clustering, régression, PCA, réseaux de neurones, entraînement PyTorch, fine-tuning LoRA, RAG, évaluation et préparation des données._
 
@@ -130,6 +130,7 @@ _Clustering, régression, PCA, réseaux de neurones, entraînement PyTorch, fine
 | [Condenser un Random Forest en un seul arbre de décision](https://www.monshotdata.com/p/condenser-random-forest-arbre-decision) | [Random Forest vers arbre de décision](https://github.com/moncoachdata/MonShotData/blob/main/Machine%20Learning/Random-Forest-Vers-Arbre-Decision.ipynb) | [Colab](https://colab.research.google.com/github/moncoachdata/MonShotData/blob/main/Machine%20Learning/Random-Forest-Vers-Arbre-Decision.ipynb) |
 | [Fine-tuning complet, LoRA ou RAG : lequel choisir ?](https://www.monshotdata.com/p/fine-tuning-lora-rag-quelle-approche-choisir) | [Fine-tuning vs LoRA vs RAG](https://github.com/moncoachdata/MonShotData/blob/main/Machine%20Learning/Fine-tuning-vs-LoRA-vs-RAG.ipynb) | [Colab](https://colab.research.google.com/github/moncoachdata/MonShotData/blob/main/Machine%20Learning/Fine-tuning-vs-LoRA-vs-RAG.ipynb) |
 | [Test-time augmentation : un gain qui n'est pas garanti](https://www.monshotdata.com/p/test-time-augmentation) | [Augmentation train et test-time](https://github.com/moncoachdata/MonShotData/blob/main/Machine%20Learning/Augmentation-Train-et-Test-time.ipynb) | [Colab](https://colab.research.google.com/github/moncoachdata/MonShotData/blob/main/Machine%20Learning/Augmentation-Train-et-Test-time.ipynb) |
+| [4 variantes de LoRA : qu'est-ce qui est entraîné ?](https://www.monshotdata.com/p/variantes-lora-fa-vera-delta-lora-plus) | [Variantes de LoRA](https://github.com/moncoachdata/MonShotData/blob/main/Machine%20Learning/Variantes-de-LoRA.ipynb) | [Colab](https://colab.research.google.com/github/moncoachdata/MonShotData/blob/main/Machine%20Learning/Variantes-de-LoRA.ipynb) |
 
 **Autres notebooks du dossier**
 
